@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foydalanuvchilar Filtri va Qo'shish</title>
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="controls">
+            <input type="text" class="input" placeholder="Foydalanuvchi ismini kiriting...">
+
+            <select id="region">
+                <option value="">Regionni tanlang</option>
+                <option value="toshkent">Toshkent</option>
+                <option value="fargona">Farg'ona</option>
+                <option value="samarqand">Samarqand</option>
+            </select>
+        </div>
+
+        <hr>
+
+        <form class="form">
+            <h3>Yangi foydalanuvchi qo'shish</h3>
+            
+            <div class="form-group">
+                <label for="username">Foydalanuvchi ismi:</label>
+                <input type="text" id="username" name="username" required placeholder="Ism kiriting">
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email manzili:</label>
+                <input type="email" id="email" name="email" required placeholder="example@mail.com">
+            </div>
+
+            <button type="submit">Qo'shish</button>
+        </form>
+
+        <hr>
+
+        <div id="user-list">
+            </div>
+    </div>
+
+    <script type="module" src="./javascript/app.js"></script>
+</body>
+</html>
